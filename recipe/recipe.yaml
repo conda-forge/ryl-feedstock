@@ -1,5 +1,5 @@
 context:
-  version: "0.30.0"
+  version: "0.31.0"
 
 package:
   name: ryl
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/owenlamont/ryl/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 6c005e39d0952dec7b937a0e9efb27a381979621a880ae6dee29777a641a94af
+  sha256: 8634083cf8f198c9e9cc1a7d46873823f190f4d3eb35037996c75624c4f5b15e
 
 build:
   number: 0
